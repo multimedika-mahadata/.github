@@ -35,22 +35,6 @@
 | **DokterEMR** | Rekam Medis Elektronik terintegrasi **SATUSEHAT** untuk praktik mandiri dan klinik. | [dokteremr.com](https://dokteremr.com) |
 | **ERP Multimedika** | Sistem Enterprise Resource Planning internal untuk operasional, keuangan, SDM, dan manajemen lintas brand. | Internal |
 
-## Peta Repository Utama
-
-| Repository | Peran | Stack |
-| --- | --- | --- |
-| [`workspace-dokterpost`](https://github.com/multimedika-mahadata/workspace-dokterpost) | Backend multi-brand, panel admin terpusat, API blog lintas brand, & MCP Server (OAuth 2.1) | Laravel 12 · Filament v4 · PostgreSQL · Redis · FrankenPHP |
-| [`workshopdokterpost-tanstack-frontend`](https://github.com/multimedika-mahadata/workshopdokterpost-tanstack-frontend) | Frontend katalog workshop, webinar, membership & blog DokterPost | TanStack Start · React 19 · Bun · Tailwind v4 |
-| [`doktertkhi-tanstack-frontend`](https://github.com/multimedika-mahadata/doktertkhi-tanstack-frontend) | Frontend bimbingan belajar, kuis, & latihan topik DokterTKHI | React 19 · TanStack Router · Bun · Tailwind v4 |
-| [`dokterpns-tanstack-frontend`](https://github.com/multimedika-mahadata/dokterpns-tanstack-frontend) | Frontend persiapan CPNS/PPPK, formasi SSCASN & analitik DokterPNS | TanStack Start · React 19 · Bun · Tailwind v4 |
-| [`ukomnas-tanstack-start-frontend`](https://github.com/multimedika-mahadata/ukomnas-tanstack-start-frontend) | Frontend simulasi CBT, pembahasan & AI UKOMNAS | TanStack Start · React 19 · Bun · Tailwind v4 |
-| `backend-doktercares` | Backend, panel admin, API, & MCP User Lookup DokterCares | Laravel 12 · Filament v4 · Laravel MCP · Passport |
-| `doktercares-tanstack-start` | Frontend utama platform DokterCares | TanStack Start · React 19 · Bun · Tailwind v4 |
-| `doktercares-website-rekomendasi-ppds-ppdgs` | Website rekomendasi PPDS/PPDGS DokterCares | Frontend Web |
-| `dokteremr-nextjs-frontend` | Landing site & blog resmi DokterEMR | TanStack Start · React 19 · Bun · Tailwind v4 |
-| `erp` *(internal)* | Sistem ERP internal PT Multi Medika Mahadata | Internal Web App |
-| `multimedika` *(internal)* | Website profil perusahaan PT Multi Medika Mahadata | Company Profile Web |
-
 ## Tech Stack Standar
 
 - **Backend:** PHP 8.3+, Laravel 12, Filament v4, Laravel Octane (FrankenPHP), PostgreSQL (multi-DB per brand), Redis, Google Cloud Storage, Laravel MCP
